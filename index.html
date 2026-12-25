@@ -1,1 +1,101 @@
 # hamrah-ai
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>همراه AI</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#0b1020;color:#fff;
+ font-family:Tahoma,Arial,sans-serif;
+ padding:20px;min-height:100vh
+}
+.container{max-width:650px;margin:auto}
+header{text-align:center;padding:35px 10px}
+.logo{font-size:48px}
+h1{font-size:32px;margin:10px}
+header p{color:#aab5d0}
+.card{
+ background:#151e33;border:1px solid #293650;
+ border-radius:18px;padding:20px;margin:15px 0
+}
+h2{font-size:19px;color:#75e0c1}
+.market{
+ display:flex;justify-content:space-between;
+ padding:14px 0;border-bottom:1px solid #293650
+}
+.market:last-child{border:0}
+.status{color:#75e0c1;font-size:13px}
+input{
+ width:100%;padding:14px;border-radius:12px;
+ border:1px solid #35435e;background:#0b1020;
+ color:white;font-size:16px;margin:10px 0
+}
+button{
+ background:#35c9a0;color:#071b19;border:0;
+ padding:13px 20px;border-radius:12px;
+ font-size:16px;font-weight:bold;cursor:pointer
+}
+#answer{line-height:2;color:#d4e4ef;margin-top:12px}
+footer{text-align:center;color:#71809b;margin:30px}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<div class="logo">🧠</div>
+<h1>همراه AI</h1>
+<p>دستیار هوشمند زندگی و بازارهای مالی</p>
+<span class="status">● نسخه آزمایشی فعال است</span>
+</header>
+
+<div class="card">
+<h2>📊 بازارهای مالی</h2>
+<div class="market">
+<span>بورس تهران</span>
+<span class="status">در حال توسعه</span>
+</div>
+<div class="market">
+<span>طلا</span>
+<span class="status">در حال توسعه</span>
+</div>
+<p style="color:#aab5d0;font-size:13px">
+قیمت‌ها هنوز به داده زنده متصل نیستند.
+</p>
+</div>
+
+<div class="card">
+<h2>🤖 گفت‌وگو با همراه</h2>
+<input id="message" placeholder="پیامت رو برای همراه بنویس...">
+<button onclick="reply()">ارسال پیام</button>
+<div id="answer"></div>
+</div>
+
+<div class="card">
+<h2>🧠 حافظه همراه</h2>
+<p style="color:#aab5d0">
+این بخش در نسخه بعدی به حافظه پایدار متصل می‌شود.
+</p>
+</div>
+
+<footer>HAMRAH AI · نسخه 0.1</footer>
+</div>
+
+<script>
+function reply(){
+ const message=document.getElementById("message").value.trim();
+ const answer=document.getElementById("answer");
+ if(!message){
+  answer.innerText="اول پیامت رو بنویس.";
+  return;
+ }
+ answer.innerText="پیامت دریافت شد: "+message+
+ "\n\nمن فعلاً نسخه اولیه همراه هستم و هنوز به هوش مصنوعی متصل نشده‌ام.";
+ document.getElementById("message").value="";
+}
+</script>
+</body>
+</html>
